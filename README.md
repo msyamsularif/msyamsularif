@@ -6,13 +6,11 @@
 [![GitHub AbhishekSinghDhadwal](https://img.shields.io/github/followers/msyamsularif?label=follow&style=social)](https://github.com/msyamsularif)&nbsp;
 ### 👨🏻‍💻  About Me
 
-💻  I'm a passionate Mobile Engineer dedicated to building high-performance, cross-platform applications (Android & iOS) using **Flutter**. 
+I am a Mobile Engineer with strong expertise in building cross-platform mobile applications using Flutter for Android and iOS. Throughout my career, I have contributed to impactful projects, including application modernization, scalable UI design systems, CI/CD automation, analytics implementation, and collaboration with cross-functional teams to deliver high-quality products.
 
-🤖  Currently, I am expanding my expertise by blending mobile development with Artificial Intelligence.
+Beyond mobile development, I actively research and implement AI-powered solutions, including agentic workflows and developer productivity tools, to streamline software development processes and improve engineering efficiency. I enjoy exploring the practical application of Large Language Models (LLMs) and AI automation to solve real-world engineering challenges.
 
-🌱  Always learning, adapting, and exploring new horizons in mobile architecture and AI integration.
-
-📄  For cooperation, networking, or to request my resume, please feel free to contact me. Thank you!
+With a Bachelor's degree in Informatics Engineering and a passion for continuous learning, I strive to build clean, maintainable, and scalable software while leveraging emerging technologies to create greater impact.
 
 ## 🛠  Tech Stack
 
