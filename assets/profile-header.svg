@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="238" viewBox="0 0 880 238" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Syamsul Arif</title>
+<desc id="desc">Flutter engineer for Android and iOS, building practical AI tooling.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#10172B"/><stop offset="1" stop-color="#203853"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="878" height="236" rx="25" fill="url(#bg)" stroke="#39526C" stroke-width="2"/>
+<path d="M656 59h69l46 60h57M667 178h58l46-59M771 119l49 52" fill="none" stroke="#5182A2" stroke-width="2"/>
+<path d="M634 93h55l25 26h57" fill="none" stroke="#75E0D0" stroke-width="3"/>
+<g fill="#101B2B" stroke="#75E0D0" stroke-width="3"><circle cx="634" cy="93" r="5"/><circle cx="771" cy="119" r="8"/><circle cx="828" cy="119" r="5"/></g>
+<g fill="#789FB6"><circle cx="656" cy="59" r="4"/><circle cx="667" cy="178" r="4"/><circle cx="820" cy="171" r="4"/></g>
+<rect x="48" y="46" width="27" height="3" rx="1.5" fill="#75E0D0"/>
+<text x="86" y="53" fill="#A7EFE3" font-family="monospace" font-size="15" letter-spacing="2">MOBILE ENGINEER</text>
+<text x="47" y="120" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="44" font-weight="700">Muhammad Syamsul Arif</text>
+<text x="49" y="162" fill="#CEDCEB" font-family="system-ui, sans-serif" font-size="22">Flutter for Android &amp; iOS  /  Practical AI tooling</text>
+</svg>
